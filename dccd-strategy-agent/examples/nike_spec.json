@@ -1,64 +1,78 @@
 {
  "company": "Nike",
  "author": "Zuhayr Rahman Chowdhury",
- "competitive_advantage": "the world's strongest sports brand and athlete roster (including Jordan); rivals can't buy decades of brand heat.",
+ "competitive_advantage": "The world's best-known sports brand and its star athletes, including Jordan. Rivals can copy shoes, but not decades of fame.",
  "statements": {
-  "define": "For athletes and sport-inspired consumers, especially young sneaker buyers, Nike offers performance and lifestyle footwear and apparel that help them perform and express identity.",
-  "create": "Nike wins on higher WTP: brand, athletes and innovation support premium prices (42.9% gross margin, FY2026). The brand is a sustained advantage; product innovation is now only temporary.",
-  "capture": "Rivalry and powerful retailers take value through discounting and shelf space. Nike's brand keeps pricing power, but its direct-to-consumer push ceded shelves to On and Hoka.",
-  "deliver": "Athlete marketing, innovation, outsourced manufacturing and rebuilt wholesale reinforce one brand-heat engine. Nike refuses owned factories and low-price lines; the risk is a slower innovation pipeline."
+  "define": "Athletes and sport fans, especially teens and young adults who care about sneakers. Nike sells them shoes and clothing that help them play better and show who they are.",
+  "create": "On a premium, not low prices: the brand, star athletes and new shoe technology let Nike charge more (40.8% gross margin before a one-off tariff refund, FY2026). The brand is hard to copy; the shoes are not.",
+  "capture": "Rivals and big retailers take the most value: On and Hoka won runners, and stores push discounts. The brand still pulls shoppers in, but sales fell 11% last quarter and 29% in China.",
+  "deliver": "Star athletes, new shoe technology, outsourced factories and rebuilt store partnerships feed one loop: fame sells shoes at full price, which pays for more athletes and products. The risk is new products not keeping the brand exciting."
  },
- "one_line": "Nike sells brand heat at premium prices; watch whether innovation wins back share from On and Hoka.",
+ "one_line": "Nike sells fame at premium prices; the big question is whether new products win back young buyers.",
  "chain": {
   "define": [
-   "**Who:** athletes and sport-inspired consumers, especially young sneaker buyers",
-   "**What:** performance and lifestyle footwear and apparel",
-   "**Problem solved:** perform better and express identity through sport"
+   "**Customer:** athletes and sport fans, especially young sneaker buyers",
+   "**Offer:** sports shoes and clothing for playing and for style",
+   "**Problem:** cheap shoes don't perform or impress; small brands lack range"
   ],
   "create": [
-   "**WTP vs. cost:** wedge from WTP (brand, athletes); cost from outsourced scale",
-   "**Positioning map:** premium and on the frontier, pressured by On and Hoka",
-   "**VRI:** brand and Jordan sustained; innovation only temporary"
+   "**Edge:** a premium: people pay more for the Nike name",
+   "**Why people buy:** star athletes, Jordan, new shoe technology",
+   "**Will it last?** the brand and Jordan are hard to copy; shoes are not"
   ],
   "capture": [
-   "**Six forces:** rivalry and retailer (buyer) power are strongest",
-   "**Power:** brand pull beats most rivals; weaker with retailers after the direct-to-consumer push"
+   "**Biggest threats:** rivals like On and Hoka, and retailers that push discounts",
+   "**Defence:** the brand still draws shoppers; shelf space is being won back"
   ],
   "deliver": [
-   "**Activities:** athlete marketing, innovation, outsourced manufacturing, rebuilt wholesale",
-   "**Fit:** athletes create brand heat, full prices fund more athletes and innovation"
+   "**Key activities:** athlete deals, new technology, outsourced factories, store partners",
+   "**The loop:** athletes → fame → full-price sales → money for more athletes"
   ]
  },
  "define": {
   "who": [
-   "Athletes and sport-inspired consumers worldwide, especially teens and young adults in sneaker culture",
-   "B2C: the consumer uses, decides and pays; retailers (Foot Locker, Dick's) are the channel"
+   "**Sport fans:** athletes and sport-inspired shoppers worldwide, mostly teens and young adults",
+   "**Who pays:** the shopper chooses and pays; stores like Foot Locker and Dick's sell most of it"
   ],
   "what": [
-   "Hired to help them perform in sport and express identity through what they wear",
-   "Today they use Adidas, On, Hoka, New Balance, Asics or cheaper generic brands"
+   "**The offer:** shoes and clothing that help people play better and look good",
+   "**Alternatives:** Adidas, On, Hoka, New Balance, Asics, or cheaper store brands"
   ],
   "problem": [
-   "Generic shoes don't perform or signal status; niche brands lack range and cultural reach",
-   "Nike closes the gap with performance technology plus the strongest brand in sport"
+   "**The pain:** cheap shoes don't perform or impress; small brands lack range",
+   "**The fix:** sports technology plus the most famous name in sport"
   ],
-  "takeaway": "Weakest premise: that young consumers still see Nike as the most exciting brand."
+  "takeaway": "The biggest risk: young buyers no longer seeing Nike as the most exciting brand.",
+  "stats": [
+   {
+    "value": "$46.4B",
+    "label": "revenue (FY2026, flat)"
+   },
+   {
+    "value": "59%",
+    "label": "sold through retailers ($27.5B)"
+   },
+   {
+    "value": "-11%",
+    "label": "sales, latest quarter (Q2 FY2027)"
+   }
+  ]
  },
  "create": {
   "wtp_vs_cost": [
-   "**Moves WTP:** brand and athletes, Jordan, Air and ZoomX innovation, cultural hype",
-   "**Table stakes:** comfort, fit, availability, everyday styling",
-   "**Cost levers:** outsourced manufacturing at scale, global sourcing, marketing scale",
-   "**Wedge:** higher WTP: premium prices with a 42.9% gross margin (FY2026)"
+   "**What people pay for:** the Nike name, star athletes, Jordan, Air and ZoomX shoes",
+   "**Basics every brand has:** comfort, fit, everyday styles",
+   "**How it keeps cost down:** outsourced factories at huge scale, global buying",
+   "**Result:** premium prices with a 40.8% gross margin (FY2026, before a tariff refund)"
   ],
   "map_reading": [
-   "Axes: brand prestige and innovation vs price",
-   "Customers pick Nike for brand and sport; On and Hoka for running innovation",
-   "Nike, Adidas and Skechers sit on the frontier; New Balance sits inside it"
+   "Up: more brand appeal and new technology; right: cheaper",
+   "Dashed line: the best value on offer today",
+   "On is pricier with more buzz; New Balance and Hoka fall behind"
   ],
-  "takeaway": "A WTP position resting on the brand more than on products.",
+  "takeaway": "Nike wins on a premium from its brand, more than from its products.",
   "map": {
-   "y_label": "Brand prestige and innovation",
+   "y_label": "Brand appeal and new technology",
    "x_label": "(price to customer)",
    "firms": [
     {
@@ -234,14 +248,52 @@
   "takeaway": "The system depends on one thing: innovation that keeps the brand hot with young consumers."
  },
  "titles": {
-  "statements": "Nike Sells Brand Heat at Premium Prices",
-  "chain": "Brand Heat Links Every Stage of Nike's Strategy",
-  "define": "Young Sneaker Buyers Hire Nike to Perform and Belong",
-  "create": "Nike Wins on WTP: Brand Drives a 42.9% Gross Margin",
-  "vri": "The Brand and Jordan Are Sustained; Innovation Is Not",
-  "capture": "Rivals and Retailers Cap Prices; the Brand Pushes Back",
-  "activities": "Athlete Marketing and Innovation Carry the Strategy",
-  "fit": "The System Depends on Innovation Keeping Nike Hot"
+  "statements": "Nike Sells Fame at Premium Prices",
+  "chain": "Each Part Builds on the Nike Brand",
+  "define": "Young Sneaker Buyers Choose Nike to Play and Belong",
+  "create": "Nike Wins on a Premium: the Brand Drives a 40.8% Margin",
+  "edge": "Only the Brand and Jordan Are Hard to Copy"
  },
- "source": "Nike FY2026 10-K and earnings releases; figures marked est. are estimates"
+ "source": "Nike FY2026 10-K; Q2 FY2027 results (Dec 17, 2026)",
+ "chain_takeaway": "Every part rests on one thing: Nike staying the brand young people want to wear.",
+ "advantage_table": [
+  {
+   "strength": "The Nike brand and its star athletes",
+   "why": "Lets Nike charge more and pulls shoppers into stores",
+   "copy": "Hard: decades of fame no rival can buy",
+   "threat": "Rivals like On and Hoka winning young buyers",
+   "lasts": "Long-lasting, but fading with youth",
+   "highlight": true
+  },
+  {
+   "strength": "The Jordan brand",
+   "why": "A cultural icon that sells at high prices",
+   "copy": "Very hard: cannot be recreated",
+   "threat": "Discounting by retailers",
+   "lasts": "Long-lasting",
+   "highlight": true
+  },
+  {
+   "strength": "New shoe technology (Air, ZoomX)",
+   "why": "Gives athletes a real reason to pay more",
+   "copy": "Easy: On and Hoka caught up in running",
+   "threat": "Rivals with newer running shoes",
+   "lasts": "Short-lived: one product cycle"
+  },
+  {
+   "strength": "Huge outsourced factory network",
+   "why": "Lowers cost per pair; factories compete for Nike's orders",
+   "copy": "Partly: Adidas has similar scale",
+   "threat": "Tariffs and factory costs",
+   "lasts": "Matched by Adidas"
+  },
+  {
+   "strength": "Rebuilt partnerships with retailers",
+   "why": "Back on shelves it left (wholesale up 6% to $27.5B)",
+   "copy": "Easy: any brand can sell through stores",
+   "threat": "Retailers giving space to rivals",
+   "lasts": "Short-lived unless products sell"
+  }
+ ],
+ "edge_takeaway": "Only the brand and Jordan are hard to copy; shoes and store deals are easy to match."
 }
